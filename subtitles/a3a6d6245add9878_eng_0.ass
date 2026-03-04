@@ -1,0 +1,425 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.49,0:00:08.93,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:00:17.29,0:00:19.17,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:00:19.25,0:00:21.81,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:00:21.89,0:00:22.93,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:24.57,0:00:26.17,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:26.25,0:00:28.57,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:30.01,0:00:32.33,Default,,0,0,0,,Azarath Metrion Zinthos!
+Dialogue: 0,0:00:34.25,0:00:35.69,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:35.77,0:00:38.25,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:00:39.93,0:00:41.13,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:00:42.97,0:00:44.53,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:00:44.61,0:00:46.93,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:00:48.77,0:00:50.13,Default,,0,0,0,,[thud]
+Dialogue: 0,0:00:53.41,0:00:54.73,Default,,0,0,0,,[claflg]
+Dialogue: 0,0:00:55.49,0:00:56.73,Default,,0,0,0,,[claflg]
+Dialogue: 0,0:00:57.37,0:01:00.61,Default,,0,0,0,,[Cyborg grunting]
+Dialogue: 0,0:01:00.69,0:01:02.37,Default,,0,0,0,,Just a... little more.
+Dialogue: 0,0:01:02.45,0:01:04.73,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:01:05.85,0:01:07.21,Default,,0,0,0,,[claflg]
+Dialogue: 0,0:01:10.41,0:01:12.33,Default,,0,0,0,,Come on,\NCyborg, push.
+Dialogue: 0,0:01:12.41,0:01:13.49,Default,,0,0,0,,What's it...
+Dialogue: 0,0:01:13.57,0:01:14.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:01:14.61,0:01:15.73,Default,,0,0,0,,...|ook like I'm doing?
+Dialogue: 0,0:01:16.13,0:01:18.33,Default,,0,0,0,,Punch it, Cy.\NStraight through the roof.
+Dialogue: 0,0:01:18.41,0:01:22.41,Default,,0,0,0,,Yes. Inform that large mass\Nof metal who is the boss.
+Dialogue: 0,0:01:22.49,0:01:23.97,Default,,0,0,0,,Uh, g0, Cyborg.
+Dialogue: 0,0:01:27.25,0:01:29.45,Default,,0,0,0,,-A|| right, Cyborg. Come on.\N-[Beast Boy] You got it!
+Dialogue: 0,0:01:31.05,0:01:33.65,Default,,0,0,0,,It's no good.\NShut it down.
+Dialogue: 0,0:01:33.97,0:01:35.05,Default,,0,0,0,,No way, Cyborg.
+Dialogue: 0,0:01:35.13,0:01:37.33,Default,,0,0,0,,I won't let you quit.\NCome on. Push.
+Dialogue: 0,0:01:37.93,0:01:40.13,Default,,0,0,0,,-I can't!\N-Yes, you can.
+Dialogue: 0,0:01:40.85,0:01:43.65,Default,,0,0,0,,No, I can't!
+Dialogue: 0,0:01:43.73,0:01:44.69,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:01:44.77,0:01:46.41,Default,,0,0,0,,[thud]
+Dialogue: 0,0:01:50.41,0:01:54.21,Default,,0,0,0,,I give you a nine for the dive\Nbut a two for the landing.
+Dialogue: 0,0:01:58.57,0:01:59.69,Default,,0,0,0,,Nobody asked you.
+Dialogue: 0,0:01:59.77,0:02:02.09,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:02:04.13,0:02:06.53,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:02:08.25,0:02:09.61,Default,,0,0,0,,IJ' When there's trouble {\i1}H'{\i0}
+Dialogue: 0,0:02:09.69,0:02:12.81,Default,,0,0,0,,IJ' You know who to call {\i1}N'{\i0}
+Dialogue: 0,0:02:12.89,0:02:13.85,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:02:13.93,0:02:15.21,Default,,0,0,0,,IJ' From their tower IJ'
+Dialogue: 0,0:02:15.29,0:02:18.17,Default,,0,0,0,,IJ' They can see it all {\i1}H'{\i0}
+Dialogue: 0,0:02:18.25,0:02:19.57,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:02:19.65,0:02:22.29,Default,,0,0,0,,IJ' When there's evil\Non the attack N'
+Dialogue: 0,0:02:22.37,0:02:25.13,Default,,0,0,0,,IJ' You can rest knowing\Nthey got your back IJ'
+Dialogue: 0,0:02:25.21,0:02:29.21,Default,,0,0,0,,{\i1}N{\i0} 'Cause when the world\Nneeds heroes on patrol IJ'
+Dialogue: 0,0:02:29.29,0:02:33.33,Default,,0,0,0,,{\i1}N{\i0} Teen Titans go IJ'
+Dialogue: 0,0:02:33.41,0:02:37.73,Default,,0,0,0,,H' With their superpowers\Nthey unite {\i1}N{\i0}
+Dialogue: 0,0:02:37.81,0:02:38.89,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:02:38.97,0:02:41.01,Default,,0,0,0,,IJ' Never met a villain {\i1}H'{\i0}
+Dialogue: 0,0:02:41.09,0:02:44.65,Default,,0,0,0,,H' That they liked\NTeen Titans IJ'
+Dialogue: 0,0:02:44.73,0:02:47.45,Default,,0,0,0,,IJ' They've got\Nthe bad guys on the run N'
+Dialogue: 0,0:02:47.53,0:02:50.13,Default,,0,0,0,,IJ' They never stop\Ntill the job gets done {\i1}N{\i0}
+Dialogue: 0,0:02:50.21,0:02:54.53,Default,,0,0,0,,IJ' 'Cause when the world\Nis losing all control IJ'
+Dialogue: 0,0:02:54.61,0:02:58.09,Default,,0,0,0,,{\i1}N{\i0} Teen Titans go IJ'
+Dialogue: 0,0:02:58.17,0:03:00.13,Default,,0,0,0,,IJ' One two three four go {\i1}H'{\i0}
+Dialogue: 0,0:03:00.21,0:03:01.37,Default,,0,0,0,,IJ' Teen Titans NH'
+Dialogue: 0,0:03:07.65,0:03:09.61,Default,,0,0,0,,Cyborg, what\Nhappened back there?
+Dialogue: 0,0:03:10.09,0:03:11.21,Default,,0,0,0,,Get off my back.
+Dialogue: 0,0:03:11.57,0:03:13.61,Default,,0,0,0,,I'm on your side,\Nremember?
+Dialogue: 0,0:03:13.69,0:03:15.53,Default,,0,0,0,,I was just trying to get you\Nto kick it up a notch.
+Dialogue: 0,0:03:15.61,0:03:18.73,Default,,0,0,0,,I don't have another notch!\NI'm not like you, okay?
+Dialogue: 0,0:03:18.81,0:03:21.29,Default,,0,0,0,,When I say I can't,\NI can't!
+Dialogue: 0,0:03:22.57,0:03:24.05,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:03:24.13,0:03:26.81,Default,,0,0,0,,When I was an athlete,\Nwhen I was human,
+Dialogue: 0,0:03:26.89,0:03:28.65,Default,,0,0,0,,I loved pushing my limits.
+Dialogue: 0,0:03:28.73,0:03:31.29,Default,,0,0,0,,Getting stronger,\Nfaster, better.
+Dialogue: 0,0:03:31.37,0:03:33.41,Default,,0,0,0,,Just by trying harder\Nthan I ever had before.
+Dialogue: 0,0:03:33.81,0:03:36.93,Default,,0,0,0,,My coaches would always tell me\Nto give 110 percent.
+Dialogue: 0,0:03:37.01,0:03:38.93,Default,,0,0,0,,-And I always did.\N-You still can.
+Dialogue: 0,0:03:39.33,0:03:43.33,Default,,0,0,0,,My muscles are mechanical now.\NLimits are built in.
+Dialogue: 0,0:03:43.41,0:03:47.41,Default,,0,0,0,,No matter how hard I try,\N100 percent is all I've got.
+Dialogue: 0,0:03:47.81,0:03:50.53,Default,,0,0,0,,-I didn't know.\N-We||, now you do.
+Dialogue: 0,0:03:52.09,0:03:54.41,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:03:55.41,0:03:57.89,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:04:02.57,0:04:04.61,Default,,0,0,0,,[fighters grunting on TV]
+Dialogue: 0,0:04:04.69,0:04:07.53,Default,,0,0,0,,Whoa, and I thought\NRaven looked grumpy.
+Dialogue: 0,0:04:07.61,0:04:10.85,Default,,0,0,0,,Our friend is more dismal\Nthan the swamp moons of Mulwark.
+Dialogue: 0,0:04:10.93,0:04:12.81,Default,,0,0,0,,Measures must be taken.
+Dialogue: 0,0:04:12.89,0:04:14.17,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:04:14.25,0:04:17.41,Default,,0,0,0,,To replenish your heart\Nwith warmness and cheer,
+Dialogue: 0,0:04:17.49,0:04:21.41,Default,,0,0,0,,I offer a traditional\NTamaranean folk song.
+Dialogue: 0,0:04:21.49,0:04:22.45,Default,,0,0,0,,[inhales]
+Dialogue: 0,0:04:22.53,0:04:24.97,Default,,0,0,0,,[shrieking]
+Dialogue: 0,0:04:27.09,0:04:31.65,Default,,0,0,0,,[shouting]\NStarfire, cut it out!
+Dialogue: 0,0:04:31.73,0:04:33.57,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:04:34.37,0:04:35.85,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:04:43.21,0:04:46.93,Default,,0,0,0,,Okay, dude,\Nkeep your eye on the cookie.
+Dialogue: 0,0:04:47.01,0:04:48.25,Default,,0,0,0,,[chomp]
+Dialogue: 0,0:04:48.33,0:04:49.45,Default,,0,0,0,,[trumpets]
+Dialogue: 0,0:04:51.69,0:04:53.17,Default,,0,0,0,,Ta-da!
+Dialogue: 0,0:04:57.01,0:04:58.21,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:59.41,0:05:00.37,Default,,0,0,0,,[thud]
+Dialogue: 0,0:05:00.45,0:05:01.41,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:05:01.49,0:05:03.05,Default,,0,0,0,,You're supposed to laugh.
+Dialogue: 0,0:05:03.13,0:05:04.93,Default,,0,0,0,,What do I have to do,\Nmake it fly out of my...
+Dialogue: 0,0:05:05.01,0:05:06.37,Default,,0,0,0,,Let me try.
+Dialogue: 0,0:05:08.65,0:05:09.73,Default,,0,0,0,,Uh...
+Dialogue: 0,0:05:09.81,0:05:11.25,Default,,0,0,0,,[Cybwg]\N'I don't wanna talk about it.'
+Dialogue: 0,0:05:11.33,0:05:13.41,Default,,0,0,0,,[Qunfire]
+Dialogue: 0,0:05:18.33,0:05:20.09,Default,,0,0,0,,I tried.
+Dialogue: 0,0:05:20.17,0:05:22.69,Default,,0,0,0,,Tamaranean folk songs\Nare even more cheerful
+Dialogue: 0,0:05:22.77,0:05:24.81,Default,,0,0,0,,when accompanied\Nby the Gorka pipes.
+Dialogue: 0,0:05:24.89,0:05:28.25,Default,,0,0,0,,Uh, Starfire, maybe he just\Nneeds some time alone.
+Dialogue: 0,0:05:28.33,0:05:29.61,Default,,0,0,0,,Come on, guys.
+Dialogue: 0,0:05:31.13,0:05:32.61,Default,,0,0,0,,[fig hters g ru nting]
+Dialogue: 0,0:05:34.89,0:05:36.77,Default,,0,0,0,,Oh, you picked the wrong day\Nto come online
+Dialogue: 0,0:05:36.85,0:05:38.57,Default,,0,0,0,,and mess with Cyborg!
+Dialogue: 0,0:05:38.65,0:05:41.33,Default,,0,0,0,,At least I can still\Npush myself in Cyberspace.
+Dialogue: 0,0:05:41.41,0:05:42.97,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:05:45.25,0:05:46.45,Default,,0,0,0,,B00yah!
+Dialogue: 0,0:05:46.53,0:05:48.17,Default,,0,0,0,,I don't know who you are\Nor where you're from,
+Dialogue: 0,0:05:48.25,0:05:51.17,Default,,0,0,0,,but Atlas, ljust kicked\Nyour virtual butt. Hey!
+Dialogue: 0,0:05:51.25,0:05:52.73,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:05:52.81,0:05:55.17,Default,,0,0,0,,H' Go Cyborg go Cy NH
+Dialogue: 0,0:05:59.49,0:06:02.89,Default,,0,0,0,,{\i1}[Atlas] No one defeats Atlas.\NI demand a rematch.{\i0}
+Dialogue: 0,0:06:05.53,0:06:07.25,Default,,0,0,0,,[Cybwg]\NAnytime, anywhere.
+Dialogue: 0,0:06:07.69,0:06:09.97,Default,,0,0,0,,{\i1}[Atlas]\NHow about here and now?{\i0}
+Dialogue: 0,0:06:10.53,0:06:11.49,Default,,0,0,0,,[Cyborg]\NWhat?
+Dialogue: 0,0:06:11.57,0:06:14.17,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:06:16.61,0:06:19.61,Default,,0,0,0,,Atlas is ready.\NLet the rematch begin.
+Dialogue: 0,0:06:19.69,0:06:22.41,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:06:22.49,0:06:23.77,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:06:26.93,0:06:28.73,Default,,0,0,0,,You do not want\Nto start with me, man,
+Dialogue: 0,0:06:28.81,0:06:31.05,Default,,0,0,0,,especially not over\Na stupid video game.
+Dialogue: 0,0:06:31.13,0:06:32.81,Default,,0,0,0,,Atlas never loses.
+Dialogue: 0,0:06:32.89,0:06:34.25,Default,,0,0,0,,First time for everything.
+Dialogue: 0,0:06:34.33,0:06:35.61,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:06:35.69,0:06:37.37,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:37.45,0:06:39.09,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:06:41.89,0:06:43.17,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:06:43.69,0:06:45.29,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:51.01,0:06:52.37,Default,,0,0,0,,[crash]
+Dialogue: 0,0:06:55.09,0:06:56.05,Default,,0,0,0,,Cyborg?
+Dialogue: 0,0:06:56.13,0:06:57.41,Default,,0,0,0,,Looks like he went out\Nfor some air.
+Dialogue: 0,0:06:57.49,0:06:58.81,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:59.65,0:07:01.41,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:07:01.49,0:07:03.65,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:07:03.73,0:07:06.37,Default,,0,0,0,,Sorry, folks. Can't let you\Ninterrupt the master.
+Dialogue: 0,0:07:06.45,0:07:08.29,Default,,0,0,0,,This match is one-on...
+Dialogue: 0,0:07:09.81,0:07:11.69,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:07:12.57,0:07:13.77,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:07:16.81,0:07:18.01,Default,,0,0,0,,[thud]
+Dialogue: 0,0:07:18.53,0:07:19.77,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:07:20.29,0:07:22.77,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:07:25.33,0:07:26.61,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:07:27.53,0:07:29.25,Default,,0,0,0,,Goodbye, loser.
+Dialogue: 0,0:07:30.21,0:07:31.93,Default,,0,0,0,,[Robin] Hope you came\Nlooking for a fight,
+Dialogue: 0,0:07:32.01,0:07:33.49,Default,,0,0,0,,'cause you definitely\Nfound one.
+Dialogue: 0,0:07:33.57,0:07:34.85,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:07:34.93,0:07:35.89,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:07:35.97,0:07:36.93,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:07:37.25,0:07:38.37,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:07:38.45,0:07:40.29,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:07:44.09,0:07:45.45,Default,,0,0,0,,[Splash]
+Dialogue: 0,0:07:49.89,0:07:52.05,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:07:52.13,0:07:53.33,Default,,0,0,0,,[thud]
+Dialogue: 0,0:08:00.69,0:08:01.97,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:08:04.73,0:08:06.25,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:08:07.81,0:08:10.49,Default,,0,0,0,,Humans provide no challenge.
+Dialogue: 0,0:08:11.69,0:08:12.81,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:08:12.89,0:08:14.33,Default,,0,0,0,,Mechanic, refit!
+Dialogue: 0,0:08:14.41,0:08:15.89,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:08:19.37,0:08:21.33,Default,,0,0,0,,Looking sharp out there, Atlas.\NKeep up the good...
+Dialogue: 0,0:08:21.41,0:08:23.17,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:08:25.57,0:08:26.77,Default,,0,0,0,,[Zapping]
+Dialogue: 0,0:08:28.97,0:08:30.05,Default,,0,0,0,,[all grunting]
+Dialogue: 0,0:08:30.13,0:08:31.81,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:08:32.21,0:08:33.89,Default,,0,0,0,,No challenge at all.
+Dialogue: 0,0:08:33.97,0:08:35.97,Default,,0,0,0,,[growling]
+Dialogue: 0,0:08:36.05,0:08:37.29,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:08:37.37,0:08:38.69,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:08:38.77,0:08:40.97,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:08:41.05,0:08:43.49,Default,,0,0,0,,But you will make\Namusing trophies.
+Dialogue: 0,0:08:43.57,0:08:45.09,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:08:47.25,0:08:48.61,Default,,0,0,0,,Let 'em go.
+Dialogue: 0,0:08:50.21,0:08:51.37,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:08:52.53,0:08:55.17,Default,,0,0,0,,Hold. Atlas will defeat you,
+Dialogue: 0,0:08:55.25,0:08:57.77,Default,,0,0,0,,but later, in a fair fight.
+Dialogue: 0,0:08:57.85,0:09:00.37,Default,,0,0,0,,No weapons, no friends.
+Dialogue: 0,0:09:00.45,0:09:02.61,Default,,0,0,0,,No! We finish this now.
+Dialogue: 0,0:09:03.29,0:09:04.77,Default,,0,0,0,,As you wish.
+Dialogue: 0,0:09:05.53,0:09:07.09,Default,,0,0,0,,Cyborg, we'll be all right.
+Dialogue: 0,0:09:07.17,0:09:09.33,Default,,0,0,0,,Get your strength back,\Nthen get Atlas.
+Dialogue: 0,0:09:09.41,0:09:10.93,Default,,0,0,0,,[bell rings]
+Dialogue: 0,0:09:11.01,0:09:13.09,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:09:16.81,0:09:18.53,Default,,0,0,0,,The old stadium, sunset.
+Dialogue: 0,0:09:19.09,0:09:20.45,Default,,0,0,0,,Come, if you dare,
+Dialogue: 0,0:09:20.53,0:09:22.69,Default,,0,0,0,,and I will let you have\Nyour friends back.
+Dialogue: 0,0:09:22.77,0:09:24.77,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:09:28.17,0:09:30.77,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:09:34.85,0:09:36.01,Default,,0,0,0,,[thud]
+Dialogue: 0,0:09:47.57,0:09:49.33,Default,,0,0,0,,You can't hold us\Nhere forever!
+Dialogue: 0,0:09:49.97,0:09:51.33,Default,,0,0,0,,Now, don't be a sore loser.
+Dialogue: 0,0:09:51.41,0:09:54.25,Default,,0,0,0,,Atlas is just better than you,\Nbetter than all of us.
+Dialogue: 0,0:09:54.33,0:09:59.57,Default,,0,0,0,,Your Atlas is nothing but a zalwort\Ntuvek-plixing zardmarker!
+Dialogue: 0,0:09:59.65,0:10:02.13,Default,,0,0,0,,Yeah, what she said.
+Dialogue: 0,0:10:02.21,0:10:05.09,Default,,0,0,0,,You watch your tone.\NAtlas is the greatest.
+Dialogue: 0,0:10:05.17,0:10:06.77,Default,,0,0,0,,He deserves your respect.
+Dialogue: 0,0:10:06.85,0:10:09.17,Default,,0,0,0,,So do we get bathroom breaks?
+Dialogue: 0,0:10:09.61,0:10:10.77,Default,,0,0,0,,Mechanic...
+Dialogue: 0,0:10:12.13,0:10:13.09,Default,,0,0,0,,buff me.
+Dialogue: 0,0:10:13.53,0:10:15.21,Default,,0,0,0,,You got it, champ.
+Dialogue: 0,0:10:17.21,0:10:19.65,Default,,0,0,0,,Now, remember, that Cyborg's\Ngot a decent left hook,
+Dialogue: 0,0:10:19.73,0:10:20.89,Default,,0,0,0,,so keep an eye out for--
+Dialogue: 0,0:10:20.97,0:10:23.37,Default,,0,0,0,,Never tell me what to do.
+Dialogue: 0,0:10:23.45,0:10:25.85,Default,,0,0,0,,Yeah, uh, sure thing, chief.
+Dialogue: 0,0:10:26.29,0:10:27.61,Default,,0,0,0,,Yo, Goldilocks!
+Dialogue: 0,0:10:27.69,0:10:30.41,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:10:33.17,0:10:34.49,Default,,0,0,0,,[cracks neck]
+Dialogue: 0,0:10:34.57,0:10:36.09,Default,,0,0,0,,Let's do this.
+Dialogue: 0,0:10:37.13,0:10:41.37,Default,,0,0,0,,I did not think you would come.\NHumans scare so easily.
+Dialogue: 0,0:10:41.45,0:10:42.97,Default,,0,0,0,,I'm only half human.
+Dialogue: 0,0:10:43.05,0:10:46.93,Default,,0,0,0,,And half of nothing\Nis still nothing.
+Dialogue: 0,0:10:47.01,0:10:48.41,Default,,0,0,0,,Mechanic!
+Dialogue: 0,0:10:48.49,0:10:50.65,Default,,0,0,0,,I want a fair fight, human,
+Dialogue: 0,0:10:50.73,0:10:53.69,Default,,0,0,0,,so I shall willingly\Nforego my arsenal.
+Dialogue: 0,0:10:54.37,0:10:55.77,Default,,0,0,0,,[Cyborg] Say, tool boy,\Nwhile you're at it
+Dialogue: 0,0:10:55.85,0:10:57.69,Default,,0,0,0,,why don't you shut off\Nhis big, fat mouth?
+Dialogue: 0,0:10:58.13,0:10:59.65,Default,,0,0,0,,Nobody talks\Nthat way to...
+Dialogue: 0,0:10:59.73,0:11:02.17,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:11:02.25,0:11:05.01,Default,,0,0,0,,[both screaming]
+Dialogue: 0,0:11:07.33,0:11:08.81,Default,,0,0,0,,[thud]
+Dialogue: 0,0:11:08.89,0:11:11.85,Default,,0,0,0,,You respect Atlas.\NDoes he respect you?
+Dialogue: 0,0:11:11.93,0:11:12.93,Default,,0,0,0,,Quiet, human.
+Dialogue: 0,0:11:13.45,0:11:15.17,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:11:15.25,0:11:16.65,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:11:17.49,0:11:19.13,Default,,0,0,0,,[thud]
+Dialogue: 0,0:11:25.93,0:11:26.93,Default,,0,0,0,,[thud]
+Dialogue: 0,0:11:27.45,0:11:28.69,Default,,0,0,0,,[thud]
+Dialogue: 0,0:11:29.41,0:11:30.37,Default,,0,0,0,,[crash]
+Dialogue: 0,0:11:30.45,0:11:33.05,Default,,0,0,0,,-Yeah!\N-Kick the butt.
+Dialogue: 0,0:11:33.13,0:11:34.93,Default,,0,0,0,,Go, Atlas!\NTake him down.
+Dialogue: 0,0:11:35.01,0:11:37.69,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:11:38.41,0:11:39.85,Default,,0,0,0,,[screams]
+Dialogue: 0,0:11:43.49,0:11:44.69,Default,,0,0,0,,[thud]
+Dialogue: 0,0:11:48.29,0:11:49.85,Default,,0,0,0,,[thud]
+Dialogue: 0,0:11:53.89,0:11:55.21,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:11:56.89,0:11:59.21,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:12:03.49,0:12:06.73,Default,,0,0,0,,[panting]
+Dialogue: 0,0:12:07.97,0:12:09.49,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:12:09.57,0:12:11.77,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:12:13.73,0:12:16.33,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:12:26.09,0:12:27.05,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:12:33.09,0:12:34.85,Default,,0,0,0,,[beep]
+Dialogue: 0,0:12:34.93,0:12:37.17,Default,,0,0,0,,It seems you have\Nreached your limit,
+Dialogue: 0,0:12:37.69,0:12:39.65,Default,,0,0,0,,but Atlas has power to spare.
+Dialogue: 0,0:12:39.73,0:12:41.13,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:46.17,0:12:48.09,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:12:49.21,0:12:50.53,Default,,0,0,0,,'[thud]\N_[grOans]
+Dialogue: 0,0:12:50.61,0:12:52.93,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:12:54.73,0:12:55.89,Default,,0,0,0,,Atlas!
+Dialogue: 0,0:12:55.97,0:12:56.93,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:13:00.69,0:13:02.77,Default,,0,0,0,,No one defeats Atlas.
+Dialogue: 0,0:13:02.85,0:13:05.25,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:05.33,0:13:07.05,Default,,0,0,0,,Fine. You win.
+Dialogue: 0,0:13:07.65,0:13:09.45,Default,,0,0,0,,Now let my friends go.
+Dialogue: 0,0:13:09.53,0:13:10.77,Default,,0,0,0,,No.
+Dialogue: 0,0:13:12.17,0:13:14.49,Default,,0,0,0,,But, boss, you said...
+Dialogue: 0,0:13:15.69,0:13:18.49,Default,,0,0,0,,Your friends will remain\Nas my trophies,
+Dialogue: 0,0:13:18.57,0:13:21.37,Default,,0,0,0,,and there is nothing\Nyou can do about it.
+Dialogue: 0,0:13:21.45,0:13:23.53,Default,,0,0,0,,{gasps}\N'Cyborg.
+Dialogue: 0,0:13:23.61,0:13:25.49,Default,,0,0,0,,-P|ease.\N-Get up, Cyborg.
+Dialogue: 0,0:13:25.57,0:13:27.45,Default,,0,0,0,,Get up and fight.\NYou can still beat him.
+Dialogue: 0,0:13:27.53,0:13:30.01,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:32.09,0:13:34.01,Default,,0,0,0,,No, I can't.
+Dialogue: 0,0:13:34.49,0:13:38.65,Default,,0,0,0,,Fool. Did you actually believe\Nyou could defeat Atlas?
+Dialogue: 0,0:13:38.73,0:13:42.25,Default,,0,0,0,,Iam all robot,\Nand you are only human.
+Dialogue: 0,0:13:43.13,0:13:45.61,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:51.21,0:13:52.93,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:13:57.61,0:14:00.57,Default,,0,0,0,,[Atlas]\NVictory! Atlas wins again.
+Dialogue: 0,0:14:01.09,0:14:05.45,Default,,0,0,0,,Derek Wyatt of East Gotham City,\NI dominate you.
+Dialogue: 0,0:14:08.33,0:14:09.93,Default,,0,0,0,,[twittering]
+Dialogue: 0,0:14:10.45,0:14:11.69,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:14:14.17,0:14:17.33,Default,,0,0,0,,Give it a rest.\NYou're starting to repeat yourself.
+Dialogue: 0,0:14:17.41,0:14:19.97,Default,,0,0,0,,But we must discover a way out.
+Dialogue: 0,0:14:20.05,0:14:22.41,Default,,0,0,0,,[grunts]\NOw. Ow. Ow.
+Dialogue: 0,0:14:23.05,0:14:25.89,Default,,0,0,0,,There is no way out.\NNow, be quiet, humans.
+Dialogue: 0,0:14:25.97,0:14:27.45,Default,,0,0,0,,Master's trying to relax.
+Dialogue: 0,0:14:27.53,0:14:29.69,Default,,0,0,0,,Iam not human.
+Dialogue: 0,0:14:29.77,0:14:31.01,Default,,0,0,0,,But you are.
+Dialogue: 0,0:14:31.09,0:14:32.33,Default,,0,0,0,,You should be on our side.
+Dialogue: 0,0:14:32.41,0:14:34.05,Default,,0,0,0,,I'm on the winning side.
+Dialogue: 0,0:14:34.13,0:14:37.21,Default,,0,0,0,,Atlas is the greatest.\NNo one can defeat him. No one.
+Dialogue: 0,0:14:37.29,0:14:40.41,Default,,0,0,0,,If Atlas is so great,\Nwhy does he treat you like a loser?
+Dialogue: 0,0:14:40.97,0:14:43.29,Default,,0,0,0,,Mechanic, oil!
+Dialogue: 0,0:14:43.77,0:14:45.01,Default,,0,0,0,,Coming right up, boss.
+Dialogue: 0,0:14:45.09,0:14:47.41,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:14:52.65,0:14:53.93,Default,,0,0,0,,How could I?
+Dialogue: 0,0:14:54.01,0:14:55.65,Default,,0,0,0,,They were counting on me and...
+Dialogue: 0,0:14:55.73,0:14:57.33,Default,,0,0,0,,...l just couldn't do it.
+Dialogue: 0,0:14:57.41,0:14:59.37,Default,,0,0,0,,Atlas was right.\NI am a loser.
+Dialogue: 0,0:15:00.21,0:15:02.01,Default,,0,0,0,,So that's it, man?\NYou're just gonna give up?
+Dialogue: 0,0:15:02.09,0:15:03.73,Default,,0,0,0,,What else can I do?
+Dialogue: 0,0:15:03.81,0:15:06.65,Default,,0,0,0,,I gave everything I had,\N100 percent.
+Dialogue: 0,0:15:07.09,0:15:08.37,Default,,0,0,0,,Give more.
+Dialogue: 0,0:15:08.45,0:15:09.89,Default,,0,0,0,,Your friends are in trouble.
+Dialogue: 0,0:15:09.97,0:15:12.41,Default,,0,0,0,,You have to go back.\NYou have to win.
+Dialogue: 0,0:15:12.49,0:15:15.21,Default,,0,0,0,,I can't win.\NAtlas is stronger.
+Dialogue: 0,0:15:15.29,0:15:17.69,Default,,0,0,0,,Atlas is faster.\NHe's just a better robot.
+Dialogue: 0,0:15:17.77,0:15:19.97,Default,,0,0,0,,But you aren't all robot.
+Dialogue: 0,0:15:20.05,0:15:21.29,Default,,0,0,0,,Half of you is human,
+Dialogue: 0,0:15:21.37,0:15:23.05,Default,,0,0,0,,and that's the half\Nthat can beat him.
+Dialogue: 0,0:15:24.45,0:15:26.09,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:15:28.21,0:15:29.69,Default,,0,0,0,,Time to take it up a notch.
+Dialogue: 0,0:15:29.77,0:15:32.09,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:15:38.73,0:15:40.93,Default,,0,0,0,,Mechanic, more oil.
+Dialogue: 0,0:15:46.69,0:15:49.45,Default,,0,0,0,,This is cold, human.\NBring me warm oil.
+Dialogue: 0,0:15:52.09,0:15:54.77,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:15:56.77,0:15:58.33,Default,,0,0,0,,Get it yourself.
+Dialogue: 0,0:16:00.13,0:16:01.73,Default,,0,0,0,,What was that?
+Dialogue: 0,0:16:01.81,0:16:05.09,Default,,0,0,0,,No human\Ntells Atlas what to do.
+Dialogue: 0,0:16:05.17,0:16:06.41,Default,,0,0,0,,[screams]
+Dialogue: 0,0:16:06.49,0:16:08.33,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:08.41,0:16:10.45,Default,,0,0,0,,[Cybwg]\NYou sure about that?
+Dialogue: 0,0:16:10.53,0:16:13.81,Default,,0,0,0,,I'm human, and I'm telling\Nyou to let my friends go.
+Dialogue: 0,0:16:13.89,0:16:15.09,Default,,0,0,0,,.Cyborg!\N'Yes!
+Dialogue: 0,0:16:15.17,0:16:17.13,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:21.65,0:16:23.53,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:16:25.85,0:16:27.05,Default,,0,0,0,,[crash]
+Dialogue: 0,0:16:30.57,0:16:31.69,Default,,0,0,0,,[thud]
+Dialogue: 0,0:16:31.77,0:16:33.05,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:33.13,0:16:35.41,Default,,0,0,0,,[thud]\N[Cybmg shouts]
+Dialogue: 0,0:16:35.49,0:16:36.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:16:38.53,0:16:40.25,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:16:40.33,0:16:41.85,Default,,0,0,0,,[thud]
+Dialogue: 0,0:16:43.01,0:16:45.45,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:16:48.65,0:16:51.45,Default,,0,0,0,,He doesn't respect you.\NHe doesn't even like you.
+Dialogue: 0,0:16:51.53,0:16:52.89,Default,,0,0,0,,Why do you serve him?
+Dialogue: 0,0:16:52.97,0:16:55.69,Default,,0,0,0,,I have no choice.\NAtlas is stronger than me.
+Dialogue: 0,0:16:55.77,0:16:57.21,Default,,0,0,0,,No, he isn't.
+Dialogue: 0,0:16:57.29,0:16:58.77,Default,,0,0,0,,Atlas needs you.
+Dialogue: 0,0:16:58.85,0:17:01.93,Default,,0,0,0,,You're the one who fixes him.\NYou're his strength.
+Dialogue: 0,0:17:02.01,0:17:05.09,Default,,0,0,0,,Without you, he's nothing,\Nand he knows it.
+Dialogue: 0,0:17:05.17,0:17:08.57,Default,,0,0,0,,That's why he pushes you around.\NAtlas is afraid of you.
+Dialogue: 0,0:17:17.05,0:17:18.33,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:20.89,0:17:21.85,Default,,0,0,0,,[thud]
+Dialogue: 0,0:17:21.93,0:17:23.77,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:17:26.33,0:17:28.01,Default,,0,0,0,,Still got power to spare?
+Dialogue: 0,0:17:28.85,0:17:30.25,Default,,0,0,0,,Plenty.
+Dialogue: 0,0:17:30.33,0:17:32.49,Default,,0,0,0,,[screams]
+Dialogue: 0,0:17:32.93,0:17:36.09,Default,,0,0,0,,Mechanic, concussion blaster,\Nheat cannon, now.
+Dialogue: 0,0:17:36.17,0:17:38.65,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:17:41.21,0:17:44.37,Default,,0,0,0,,-No. [grunts]\N-Then stay out of my way!
+Dialogue: 0,0:17:44.45,0:17:46.85,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:17:55.49,0:17:57.89,Default,,0,0,0,,Let's see how far you get\Nwithout my help.
+Dialogue: 0,0:17:57.97,0:17:59.89,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:18:00.65,0:18:01.77,Default,,0,0,0,,No!
+Dialogue: 0,0:18:02.69,0:18:04.21,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:18:04.29,0:18:05.57,Default,,0,0,0,,[screeches]
+Dialogue: 0,0:18:05.65,0:18:08.33,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:18:08.41,0:18:10.77,Default,,0,0,0,,You wanted a fair fight.\NThat's what you're going to get.
+Dialogue: 0,0:18:11.13,0:18:14.17,Default,,0,0,0,,Five against one?\NThis is a fair fight?
+Dialogue: 0,0:18:14.25,0:18:16.73,Default,,0,0,0,,Oh, we're not fighting.
+Dialogue: 0,0:18:16.81,0:18:19.17,Default,,0,0,0,,Think of us as referees.
+Dialogue: 0,0:18:20.01,0:18:21.57,Default,,0,0,0,,[Cybwg]\NIt's just you and me.
+Dialogue: 0,0:18:22.41,0:18:23.81,Default,,0,0,0,,[cracks neck]
+Dialogue: 0,0:18:27.09,0:18:28.53,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:33.41,0:18:36.13,Default,,0,0,0,,-Come on, Cyborg!\N-Get him, Cyborg! Get him!
+Dialogue: 0,0:18:36.21,0:18:37.93,Default,,0,0,0,,-You better beat him up!\N-You can do it, Cyborg!
+Dialogue: 0,0:18:38.01,0:18:39.89,Default,,0,0,0,,Yeah, Cyborg!\NTake him down!
+Dialogue: 0,0:18:39.97,0:18:41.53,Default,,0,0,0,,[thud]
+Dialogue: 0,0:18:41.61,0:18:44.29,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:18:48.25,0:18:50.09,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:52.25,0:18:53.29,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:18:56.33,0:18:59.05,Default,,0,0,0,,What's the matter?\NRunning out of steam?
+Dialogue: 0,0:18:59.13,0:19:01.45,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:19:01.53,0:19:03.69,Default,,0,0,0,,Push, Cyborg.\NYou can do it!
+Dialogue: 0,0:19:03.77,0:19:05.13,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:07.05,0:19:09.05,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:19:09.13,0:19:10.25,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:19:13.41,0:19:15.37,Default,,0,0,0,,[Atlas]\NYou have reached your limit.
+Dialogue: 0,0:19:15.45,0:19:16.85,Default,,0,0,0,,You cannot win.
+Dialogue: 0,0:19:18.13,0:19:21.01,Default,,0,0,0,,Yes, I can!
+Dialogue: 0,0:19:21.09,0:19:23.41,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:19:26.13,0:19:27.57,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:19:28.25,0:19:29.57,Default,,0,0,0,,[crash]
+Dialogue: 0,0:19:29.97,0:19:32.05,Default,,0,0,0,,Yeah! Cyborg! All right!
+Dialogue: 0,0:19:32.13,0:19:33.49,Default,,0,0,0,,-Yeah! Nice!\N-Woo-hoo-hoo!
+Dialogue: 0,0:19:33.57,0:19:36.01,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:19:38.81,0:19:41.73,Default,,0,0,0,,No more. I am defeated.
+Dialogue: 0,0:19:42.17,0:19:45.49,Default,,0,0,0,,You are a better robot.
+Dialogue: 0,0:19:46.33,0:19:48.65,Default,,0,0,0,,No. I'm a better person.
+Dialogue: 0,0:19:48.73,0:19:50.37,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:19:53.09,0:19:55.01,Default,,0,0,0,,Mechanic, refit.
+Dialogue: 0,0:19:55.09,0:19:57.25,Default,,0,0,0,,Aw, do it yourself.
+Dialogue: 0,0:19:57.33,0:19:58.53,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:20:01.77,0:20:04.65,Default,,0,0,0,,[Beast Boy] And the winner\Nby technological knockout,
+Dialogue: 0,0:20:04.73,0:20:07.37,Default,,0,0,0,,the mechanical maniac,\Nthe bionic bruiser,
+Dialogue: 0,0:20:07.45,0:20:09.77,Default,,0,0,0,,the one, the only Cyborg!
+Dialogue: 0,0:20:09.85,0:20:11.25,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:20:11.33,0:20:15.49,Default,,0,0,0,,I shall express my gratitude\Nwith a Tamaranean folk song.
+Dialogue: 0,0:20:15.57,0:20:16.69,Default,,0,0,0,,[all wince]
+Dialogue: 0,0:20:18.17,0:20:19.33,Default,,0,0,0,,Way to g0, Champ-
+Dialogue: 0,0:20:19.41,0:20:20.69,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:20:21.29,0:20:23.17,Default,,0,0,0,,Guess we better get you\Na new one of those.
+Dialogue: 0,0:20:23.25,0:20:24.93,Default,,0,0,0,,Don't need it anymore.
+Dialogue: 0,0:20:25.01,0:20:27.17,Default,,0,0,0,,My body may have\Nits limitations,
+Dialogue: 0,0:20:27.25,0:20:28.77,Default,,0,0,0,,but if I put my mind to it,
+Dialogue: 0,0:20:28.85,0:20:30.21,Default,,0,0,0,,there's no limit\Nto what I can do.
+Dialogue: 0,0:20:30.77,0:20:32.85,Default,,0,0,0,,After all, I'm only human.
+Dialogue: 0,0:20:34.81,0:20:36.05,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:20:45.81,0:20:48.73,Default,,0,0,0,,IJ' T-e-e-n T-i-t-a-n-s IJ'
+Dialogue: 0,0:20:48.81,0:20:50.41,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:20:50.49,0:20:51.49,Default,,0,0,0,,{\i1}H' Let's go IJ'{\i0}
+Dialogue: 0,0:20:51.57,0:20:54.33,Default,,0,0,0,,IJ' T-e-e-n T-i-t-a-n-s IJ'
+Dialogue: 0,0:20:54.41,0:20:56.09,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:20:56.17,0:20:57.13,Default,,0,0,0,,{\i1}H' Let's go IJ'{\i0}
+Dialogue: 0,0:20:57.21,0:20:59.89,Default,,0,0,0,,IJ' T-e-e-n T-i-t-a-n-s IJ'
+Dialogue: 0,0:20:59.97,0:21:01.69,Default,,0,0,0,,IJ' Teen Titans {\i1}H'{\i0}
+Dialogue: 0,0:21:01.77,0:21:02.89,Default,,0,0,0,,IJ' Let's go NH
